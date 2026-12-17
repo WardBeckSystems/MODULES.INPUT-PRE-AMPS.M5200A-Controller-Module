@@ -13,6 +13,8 @@ Ward-Beck Systems M5200A, 1985|18. Wiki page: [M5200A on WBSps.ca](https://wardb
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1985 - M5200A - WBS M5200A_Page_05.jpg](MANUALS/1985%20-%20M5200A%20-%20WBS%20M5200A_Page_05.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
